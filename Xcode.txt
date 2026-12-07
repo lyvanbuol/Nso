@@ -1,2 +1,8 @@
 # nso
 Localhost:127.0.0.1:14444:0:0
+# nso
+Ninjaschool mobile:180.93.114.122:14444:0:0
+# nso 
+Hoainiemonline:hn1.hoainiemonline.com:14444:0:0
+# nso
+Hoainiemnhangia:hn1.hoainiemnhangia.com:14444:0:0
